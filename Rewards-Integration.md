@@ -40,6 +40,13 @@ Customise the item lists and cooldown values freely.
 
 Players open the menu with `/rewards`.
 
+> **"Unknown or incomplete command" while typing:** If Minecraft shows this error
+> in red as you type `/rewards`, the command is not registered with the server's
+> Brigadier dispatcher. Make sure `register_command: true` is set in the menu file
+> and **restart the server** (not just `/dm reload`). A reload cannot register new
+> commands. See the [DeluxeMenus command registration docs](https://wiki.helpch.at/helpchat-plugins/deluxemenus/options-and-configurations/command-registration)
+> for details.
+
 The menu has two reward slots in a compact 27-slot layout:
 
 ```

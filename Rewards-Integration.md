@@ -67,7 +67,7 @@ To also grant in-game currency (EssentialsX Economy), add a console command to `
 
 ```yaml
 left_click_commands:
-  - '[console] kit mvp-daily %player_name%'
+  - '[console] essentials:kit mvp-daily %player_name%'
   - '[console] eco give %player_name% 500'
   - '[close]'
 ```

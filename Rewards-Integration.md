@@ -27,7 +27,7 @@ Customise the item lists and cooldown values freely.
 
 ## DeluxeMenus awards menu
 
-**Requires:** DeluxeMenus 1.13+, PlaceholderAPI
+**Requires:** DeluxeMenus 1.13+, PlaceholderAPI with the Player expansion (`/papi ecloud download Player`)
 
 1. Copy [`examples/deluxemenus/awards_menu.yml`](https://github.com/thomasuebel/minecraft-last-active-players/blob/master/examples/deluxemenus/awards_menu.yml) to `plugins/DeluxeMenus/gui_menus/`.
 2. Register the file in `plugins/DeluxeMenus/config.yml`:

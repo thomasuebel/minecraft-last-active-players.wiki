@@ -29,7 +29,16 @@ Customise the item lists and cooldown values freely.
 
 **Requires:** DeluxeMenus 1.13+, PlaceholderAPI
 
-Copy [`examples/deluxemenus/awards_menu.yml`](https://github.com/thomasuebel/minecraft-last-active-players/blob/master/examples/deluxemenus/awards_menu.yml) to `plugins/DeluxeMenus/gui_menus/` and run `/dm reload`. Players open the menu with `/rewards`.
+1. Copy [`examples/deluxemenus/awards_menu.yml`](https://github.com/thomasuebel/minecraft-last-active-players/blob/master/examples/deluxemenus/awards_menu.yml) to `plugins/DeluxeMenus/gui_menus/`.
+2. Register the file in `plugins/DeluxeMenus/config.yml`:
+   ```yaml
+   gui_menus:
+     awards_menu:
+       file: 'awards_menu.yml'
+   ```
+3. **Restart the server** (a `/dm reload` is not enough to register the `/rewards` command).
+
+Players open the menu with `/rewards`.
 
 The menu has two reward slots in a compact 27-slot layout:
 
